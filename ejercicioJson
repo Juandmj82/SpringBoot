@@ -1,0 +1,34 @@
+[{
+    "nombre": "Cristiano",
+    "apellido": "Ronaldo",
+    "edad": 39,
+    "equipos": [
+        "Sporting CP",
+        "Manchester United",
+        "Real Madrid",
+        "Juventus",
+        "Al Nassr"
+    ]
+},
+{
+    "nombre": "Lionel",
+    "apellido": "Messi",
+    "edad": 36,
+    "equipos": [
+        "Newell's",
+        "Barcelona",
+        "Paris Saint-Germain",
+        "Inter Miami"
+    ]
+},
+{
+    "nombre": "Neymar",
+    "apellido": "Jr",
+    "edad": 32,
+    "equipos": [
+        "Santos",
+        "Barcelona",
+        "Paris Saint-Germain"
+    ]
+}
+]

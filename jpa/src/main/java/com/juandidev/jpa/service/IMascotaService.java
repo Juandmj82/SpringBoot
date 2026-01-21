@@ -1,5 +1,6 @@
 package com.juandidev.jpa.service;
 
+import com.juandidev.jpa.dto.CertificadoMascotaDTO;
 import com.juandidev.jpa.model.Mascota;
 
 import java.util.List;
@@ -19,4 +20,8 @@ public interface IMascotaService {
                             String nuevaEspecie,
                             String nuevaRaza,
                             String nuevoColor);
+
+    public CertificadoMascotaDTO obtenerCertificado(Long idMascota);
 }
+
+

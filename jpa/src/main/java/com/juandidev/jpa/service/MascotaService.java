@@ -1,5 +1,6 @@
 package com.juandidev.jpa.service;
 
+import com.juandidev.jpa.dto.CertificadoMascotaDTO;
 import com.juandidev.jpa.model.Mascota;
 import com.juandidev.jpa.repository.IMascotaRepository;
 import lombok.RequiredArgsConstructor;
@@ -48,5 +49,19 @@ public class MascotaService implements IMascotaService {
 
         this.saveMascota(masco);
 
+    }
+
+    @Override
+    public CertificadoMascotaDTO obtenerCertificado(Long idMascota) {
+        //buscamos la mascota
+        Mascota masco = this.findMascota(idMascota);
+
+        //
+        return new CertificadoMascotaDTO(
+                masco.getNombre(),
+                masco.getEspecie(),
+                masco.getPropietario().getNombre(),
+                masco.getPropietario().getApellido()
+        );
     }
 }

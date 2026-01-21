@@ -1,5 +1,6 @@
 package com.juandidev.jpa.controller;
 
+import com.juandidev.jpa.dto.CertificadoMascotaDTO;
 import com.juandidev.jpa.model.Mascota;
 import com.juandidev.jpa.service.IMascotaService;
 import lombok.RequiredArgsConstructor;
@@ -44,6 +45,11 @@ public class MascotaController {
         Mascota masco = mascotaService.findMascota(nuevoId);
         return masco;
 
+    }
+
+    @GetMapping("/mascotas/certificado/{id}")
+    public CertificadoMascotaDTO getCertificado(@PathVariable Long id){
+        return mascotaService.obtenerCertificado(id);
     }
 
 

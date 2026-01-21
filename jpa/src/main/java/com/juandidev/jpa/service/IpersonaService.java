@@ -26,4 +26,5 @@ public interface IpersonaService {
                             int nuevaEdad);
 
 
+    void editPersona(Persona per);
 }

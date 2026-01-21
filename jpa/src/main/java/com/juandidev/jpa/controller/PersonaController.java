@@ -46,4 +46,12 @@ public class PersonaController {
 
     }
 
+    //sin modificar ID
+    @PutMapping("/personas/editar")
+    public Persona editPersona(@RequestBody Persona per){
+        persoService.editPersona(per);
+        return persoService.findPersona(per.getId());
+
+    }
+
 }

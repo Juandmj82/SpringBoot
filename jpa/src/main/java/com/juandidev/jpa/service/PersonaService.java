@@ -52,4 +52,9 @@ public class PersonaService implements IpersonaService {
         this.savePersona(perso);
 
     }
+
+    @Override
+    public void editPersona(Persona per) {
+        this.savePersona(per);
+    }
 }
